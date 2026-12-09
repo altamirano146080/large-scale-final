@@ -82,9 +82,9 @@ notebook or code.
 
 ## Proposal: Option A2
 
-> We choose **option A2** and we are going to implement oversampling techniques for imbalanced datasets.
-> We will use a **synthetic dataset** for our experiments.
-> We will implement:
-> * **Classic SMOTE (low difficulty)** $\rightarrow$ ~ $O(n^2)$ pairwise (or ~ $O(n \log n)$ with spatial indexing) + $O(m)$ sample generation ($n$ = samples, $k$ = nearest neighbors, $m$ = synthetic samples).
-> * **ADASYN (medium difficulty)** $\rightarrow$ Same asymptotic order as SMOTE (neighbor search + majority-ratio density weighting + generation), with higher constant overhead.
-> * **DAB-SMOTE (high difficulty)** $\rightarrow$ Multi-stage pipeline: noise removal + DBSCAN (up to $O(n^2)$ worst-case, or ~ $O(n \log n)$ indexed) + boundary detection + iterative generation (here $k$ is a boundary threshold multiplier, not neighbor count).
+We choose **option A2** and we are going to implement oversampling techniques for imbalanced datasets.
+We will use a **synthetic dataset** for our experiments.
+We will implement:
+* **Classic SMOTE (low difficulty)** $\rightarrow$ ~ $O(n^2)$ pairwise (or ~ $O(n \log n)$ with spatial indexing) + $O(m)$ sample generation ($n$ = samples, $k$ = nearest neighbors, $m$ = synthetic samples).
+* **ADASYN (medium difficulty)** $\rightarrow$ Same asymptotic order as SMOTE (neighbor search + majority-ratio density weighting + generation), with higher constant overhead.
+* **DAB-SMOTE (high difficulty)** $\rightarrow$ Multi-stage pipeline: noise removal + DBSCAN (up to $O(n^2)$ worst-case, or ~ $O(n \log n)$ indexed) + boundary detection + iterative generation (here $k$ is a boundary threshold multiplier, not neighbor count).
